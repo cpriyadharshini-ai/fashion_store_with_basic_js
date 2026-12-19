@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Fashion Store</title>
+</head>
+<body>
+    <header>
+        <h1>CHIC STORE</h1>
+        <nav id="nav-container">
+            <a href="#body-container">Home</a>
+            <a href="#">About</a>
+            <a href="#productSection">Product</a>
+            <a href="#cartSection">Cart</a>
+            <a href="#">Login/Register</a>
+        </nav>
+    </header>
+    <main>
+        <section id="body-container">
+            <div id="container">
+                <img src="images/background.jpg" alt="Fashion Store" id="background-image">
+                <div id="overlay">
+                    <h1 id="heading">Discover your style here</h1>
+                    <button id="shopBtn">Shop now</button>
+                </div>
+            </div>
+        </section>
+        <section id="productSection">
+            <div id="productContainer">
+                <div class="product">
+                    <img src="images/classic-shirt.jpg" alt="Classic White Shirt" class="product-image">
+                    <p class="productName">Classic White Shirt</p>
+                    <p class="productPrice">₹599</p>
+                    <button class="cartBtn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="images/beige-oversized.jpg" alt="Beige Oversized Shirt" class="product-image">
+                    <p class="productName">Beige Oversized Shirt</p>
+                    <p class="productPrice">₹899</p>
+                    <button class="cartBtn">Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="images/wide-leg-pant.jpg" alt="Wide Leg Pants" class="product-image">
+                    <p class="productName">Wide Leg Pants</p>
+                    <p class="productPrice">₹1399</p>
+                    <button class="cartBtn">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+        <section id="cartSection">
+            <h2>Your Shopping Cart</h2>
+            <div id="cartContainer">
+                <div class="cart-product">
+                    <img src="images/classic-shirt.jpg" alt="Classic White Shirt">
+                    <div class="cart-product-side">
+                        <p class="cart-product-name">Classic White Shirt</p>
+                        <p class="cart-product-price">₹599</p>
+                        <p>Quantity: </p>
+                        <span class="product-quantity">2</span>
+                        <div class="inDecBtn">
+                            <button type="button" class="decreaseBtn">-</button>
+                            <button type="button" class="increaseBtn">+</button>
+                        <button class="removeBtn">x</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-summary">
+                <p>Subtotal: </p>
+                <span class="subtotal">₹1198</span>
+                <p>Discount: </p>
+                <span class="discount">₹100</span>
+                <p>Total: </p>
+                <span class="total">₹1098</span>
+                <button class="checkoutBtn">Checkout</button>
+            </div>
+        </section>
+    </main>
+    <footer>Developed By @cpriyadharshini-ai</footer>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
