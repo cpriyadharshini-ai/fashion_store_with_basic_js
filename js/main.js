@@ -21,4 +21,28 @@ products.forEach(product=>{
     cartBtn.textContent="Add to Cart";
     productCard.appendChild(cartBtn);
     productContainer.appendChild(productCard);
+
+    cartBtn.addEventListener("click", function(){
+        const existingProduct=cart.find(pro=>pro.id===product.id);
+        if(existingProduct){
+            existingProduct.quantity+=1;
+            console.log("Already existed");
+            console.log(existingProduct.quantity);
+        }
+        else{
+            product.quantity=1;
+            cart.push(product);
+            console.log("Added");
+        }
+        displayCart();
+    });
+});
+const checkoutBtn=document.querySelector(".checkoutBtn");
+checkoutBtn.addEventListener("click", function(){
+    if(cart.length===0){
+        alert("Your cart is empty. Please add products.");
+    }
+    else{
+        checkoutBtn.textContent="Proceeding to checkout...";
+    }
 });

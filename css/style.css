@@ -76,22 +76,13 @@ section #container{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-    padding: 20px 30px;
-    justify-content: space-around;
-    align-items: center;
+    padding: 20px;
     margin: 50px;
 }
 .product{
-    width: 30%;
-    background-color: white;
+    width: 100%;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
     padding: 20px;
-    border-radius: 8px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    transition: transform 0.3s ease-in;
 }
 .product:hover{
     transform: translateY(-5px);
@@ -131,8 +122,10 @@ section #container{
     display: flex;
     align-items: flex-start;
     gap: 30px;
+    margin-top: 20px;
 }
 .cart-product{
+    width: 100%;
     display: flex;
     flex-direction: row;
     background-color: white;
@@ -140,12 +133,13 @@ section #container{
     flex: 2;
     padding: 20px;
 }
-.cart-product img{
+.cart-product .cart-image{
     width: 200px;
     height: 200px;
     object-fit: cover;
 }
 .cart-product-side{
+    width: 100%;
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -159,10 +153,10 @@ section #container{
     flex-direction: row;
     gap: 20px;
 }
-.inDecBtn button{
+.decreaseBtn, .increaseBtn, .removeBtn{
     padding: 8px 12px;
-    background-color: white;
-    border: solid 1px black;
+    background-color: lightgray;
+    border: none;
     border-radius: 8px;
     font-size: 18px;
     font-weight: bold;
@@ -213,6 +207,12 @@ footer{
         font-size: 13px;
         flex-wrap: wrap;
     }
+    #productContainer{
+        padding: 10px;
+    }
+    .product-image{
+        height: 300px;
+    }
     #overlay{
         gap: 30px;
     }
@@ -221,5 +221,91 @@ footer{
     }
     #shopBtn{
         padding: 10px 15px;
+    }
+    #productContainer{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .productName{
+        font-size: 20px;
+    }
+    .cartBtn{
+        padding: 10px 15px;
+    }
+    #cartContainer{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .cartBtn{
+        padding: 8px;
+    }
+    .cart-product{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .cart-image{
+        width: 500px;
+        height: 500px;
+    }
+    .decreaseBtn, .increaseBtn, .removeBtn{
+        padding: 8px;
+        font-size: 15px;
+    }
+}
+@media (max-width: 480px) {
+    #background-image{
+        height: 260px;
+        object-fit: cover;
+    }
+    #productContainer{
+        grid-template-columns: repeat(1, 1fr);
+        padding: 10px;
+        margin: 20px;
+    }
+    header{
+        padding: 10px 15px;
+    }
+    header h1{
+        font-size: 20px;
+    }
+    nav{
+        gap: 8px;
+        font-size: 10px;
+        flex-wrap: wrap;
+    }
+    #overlay{
+        gap: 20px;
+    }
+    #overlay h1{
+        font-size: 25px;
+    }
+    #shopBtn{
+        padding: 8px;
+        font-size: 15px;
+    }
+    .productName{
+        font-size: 15px;
+    }
+    .cartBtn{
+        padding: 8px;
+    }
+    .cart-product{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .cart-image{
+        width: 250px;
+        height: 250px;
+    }
+    .decreaseBtn, .increaseBtn, .removeBtn{
+        padding: 8px;
+        font-size: 15px;
+    }
+    #cartContainer{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
     }
 }
