@@ -73,7 +73,10 @@ section #container{
 
 /*Product*/
 #productContainer{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px 30px;
     justify-content: space-around;
     align-items: center;
     margin: 50px;
