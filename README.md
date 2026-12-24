@@ -2,6 +2,10 @@
 
 CHIC STORE is a simple fashion shopping cart website built using HTML, CSS, and JavaScript. Users can browse clothing products, add items to their cart, change quantities, and view the final price before checkout.
 
+# Live Demo
+
+[View Live Demo](https://cpriyadharshini-ai.github.io/fashion_store_with_basic_js/)
+
 ## Features
 
 - Displays products with images, names, and prices.
