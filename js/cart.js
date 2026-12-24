@@ -83,13 +83,14 @@ function displayCart(){
     displaySubtotal();
     displayDiscount();
     displayTotal();
+    displayOrderSummary()
 }
 
 function calculateSubtotal(){
     const subtotal=cart.reduce((acc, item)=>{
         return acc+(item.quantity*item.price);
     },0);
-    return subtotal;
+    return Math.round(subtotal);
 }
 function displaySubtotal(){
     const subTotal=document.querySelector(".subtotal");
@@ -100,7 +101,7 @@ function displaySubtotal(){
 function calculateDiscount(){
     const subtotal=calculateSubtotal();
     if(subtotal>=1000){
-        return Number((subtotal*0.10).toFixed(2));
+        return Math.round((subtotal*0.10));
     }
     else{
         return 0;
@@ -115,9 +116,30 @@ function calculateFinalTotal(){
     const subtotal=calculateSubtotal();
     const discount=calculateDiscount();
     const total=subtotal-discount;
-    return Number(total.toFixed(2));
+    return Math.round(total);
 }
 function displayTotal(){
     const total=document.querySelector(".total");
     total.textContent=`₹${calculateFinalTotal()}`;
+}
+
+function displayOrderSummary(){
+    const orderSummary=document.getElementById("orderSummary");
+    orderSummary.innerHTML="";
+    cart.forEach(product=>{
+        const productName=document.createElement("p");
+        productName.className="checkout-product";
+        productName.textContent=product.name;
+        orderSummary.appendChild(productName);
+
+        const productPrice=document.createElement("p");
+        productPrice.className="checkout-price";
+        productPrice.textContent=`₹${product.price}`;
+        orderSummary.appendChild(productPrice);
+
+        const productQuantity=document.createElement("p");
+        productQuantity.className="checkout-quantity";
+        productQuantity.textContent=`Quantity: ${product.quantity}`;
+        orderSummary.appendChild(productQuantity);
+    });
 }

@@ -48,6 +48,29 @@
                 <button class="checkoutBtn">Checkout</button>
             </div>
         </section>
+        <section id="checkoutSection">
+            <h1 class="checkout-title">Checkout</h1>
+            <h3 class="checkout-information">Checkout Information</h3>
+            <p id="checkoutMsg"></p>
+            <form id="customerInformation" novalidate>
+                <input type="text" name="name" id="name" placeholder="Enter your name">
+                <input type="email" name="email" id="email" placeholder="Enter your email">
+                <input type="tel" name="phoneNumber" id="phoneNumber" placeholder="Enter your phone number" >
+                <textarea name="address" id="address"></textarea>
+                <button type="submit" id="placeOrderbtn">Place Order</button>
+            </form>
+            <h2 class="order-summary">Order Summary</h2>
+            <div id="orderSummary"></div>
+        </section>
+        <section id="orderConfirmSection">
+            <h1 class="orderHeading">Order Confirmed!</h1>
+            <div id="orderStyle">
+                <p class="orderParagraph">Thank you for shopping with CHIC STORE</p>
+                <p id="nameDisplay"></p>
+                <p id="orderTotal"></p>
+                <p class="message">Your order has been successfully placed.</p>
+            </div>
+        </section>
     </main>
     <footer>Developed By @cpriyadharshini-ai</footer>
     <script src="js/products.js"></script>
